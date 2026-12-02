@@ -1,0 +1,14 @@
+name: DiamondShop
+version: '0.0.1'
+main: DiamondShop
+api-version: '1.21'
+author: Jay
+description: Playtime rewards and a dedicated Diamond Shop.
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  diamond:
+    description: Check your Diamond balance and convert playtime.
+    usage: /diamond

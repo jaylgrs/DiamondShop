@@ -1,0 +1,54 @@
+prefix: "<#55C8FF>DiamondShop</#55C8FF> <dark_gray>»</dark_gray>"
+
+commands:
+  diamond:
+    balance: "%prefix% <gray>Your Diamond balance:</gray> <#55C8FF>%diamonds%</#55C8FF>"
+    player-only: "%prefix% <red>This command can only be used by players.</red>"
+
+    help:
+      - ""
+      - "<#55C8FF><bold>DiamondShop Commands</bold></#55C8FF>"
+      - "<gray>/diamond</gray> <dark_gray>-</dark_gray> <white>View your Diamond balance and commands.</white>"
+      - "<gray>/diamond convert 30m</gray> <dark_gray>-</dark_gray> <white>Convert playtime into Diamonds.</white>"
+      - ""
+      - "<#55C8FF><bold>Examples</bold></#55C8FF>"
+      - "<gray>/diamond convert 30m</gray>"
+      - "<gray>/diamond convert 1h</gray>"
+      - ""
+
+    convert:
+      usage: "%prefix% <gray>Usage:</gray> <white>/diamond convert 30m</white>"
+      invalid-format: "%prefix% <red>Invalid amount format.</red> <gray>Use:</gray> <white>30m</white> <gray>or</gray> <white>1h</white><gray>.</gray>"
+      invalid-number: "%prefix% <red>Invalid amount.</red> <gray>Please enter a valid positive number.</gray>"
+      invalid-unit: "%prefix% <red>Invalid time unit.</red> <gray>Use</gray> <white>m</white> <gray>for minutes or</gray> <white>h</white> <gray>for hours.</gray>"
+      invalid-duration: "%prefix% <red>Invalid conversion duration.</red> <gray>Only 30-minute or full-hour conversions are allowed.</gray>"
+      minimum: "%prefix% <red>Minimum conversion is 30 minutes.</red> <gray>Use at least</gray> <white>30m</white><gray>.</gray>"
+      insufficient: "%prefix% <red>Insufficient playtime.</red> <gray>Available:</gray> <white>%available%</white> <gray>| Required:</gray> <white>%required%</white>"
+      balance-limit: "%prefix% <red>Diamond balance limit reached.</red> <gray>You cannot convert more playtime until your Diamond balance is reduced.</gray>"
+      save-failed: "%prefix% <red>Conversion failed because the data could not be saved.</red> <gray>Your Diamond balance and playtime were not changed.</gray>"
+      success: "%prefix% <green>Conversion successful!</green> <gray>Converted</gray> <white>%converted%</white> <gray>and received</gray> <#55C8FF>%diamonds% Diamond(s)</#55C8FF><gray>.</gray>"
+
+    admin:
+      balance:
+        usage: "%prefix% <gray>Usage:</gray> <white>/diamond balance <add/remove> <playername> <amount></white>"
+        permission: "%prefix% <red>You do not have permission to use this command.</red>"
+        player-not-found: "%prefix% <red>Player not found.</red> <gray>The player must have joined the server before.</gray>"
+        invalid-amount: "%prefix% <red>Invalid amount.</red> <gray>Please enter a valid whole number.</gray>"
+        positive-amount: "%prefix% <red>Amount must be greater than zero.</red>"
+        balance-limit: "%prefix% <red>Diamond balance limit reached.</red> <gray>This transaction would exceed the maximum balance.</gray>"
+        insufficient: "%prefix% <red>Insufficient Diamond balance.</red> <gray>Available:</gray> <white>%balance%</white> <gray>| Required:</gray> <white>%amount%</white>"
+        save-failed: "%prefix% <red>Failed to save the Diamond balance.</red> <gray>The transaction was not applied.</gray>"
+        add-success: "%prefix% <green>Successfully added</green> <#55C8FF>%amount% Diamonds</#55C8FF> <green>to</green> <white>%player%</white><gray>.</gray>"
+        remove-success: "%prefix% <green>Successfully removed</green> <#55C8FF>%amount% Diamonds</#55C8FF> <green>from</green> <white>%player%</white><gray>.</gray>"
+        new-balance: "%prefix% <gray>New balance of</gray> <white>%player%</white><gray>:</gray> <#55C8FF>%balance% Diamonds</#55C8FF>"
+        add-notification: "%prefix% <green>You received</green> <#55C8FF>%amount% Diamonds</#55C8FF> <green>from a server top-up!</green>"
+        remove-notification: "%prefix% <red>%amount% Diamonds were removed from your balance.</red>"
+        recipient-balance: "%prefix% <gray>Your new balance:</gray> <#55C8FF>%balance% Diamonds</#55C8FF>"
+
+shop:
+  purchase:
+    success: "%prefix% <green>Purchase successful!</green> <gray>You purchased</gray> <white>%item%</white> <gray>for</gray> <#55C8FF>%price% Diamonds</#55C8FF><gray>.</gray>"
+    insufficient: "%prefix% <red>Insufficient Diamonds.</red> <gray>Required:</gray> <white>%price%</white> <gray>| Balance:</gray> <white>%balance%</white>"
+    inventory-full: "%prefix% <red>Your inventory is full.</red> <gray>Make room before purchasing this item.</gray>"
+    invalid-item: "%prefix% <red>This shop item is unavailable.</red> <gray>Please contact an administrator.</gray>"
+    save-failed: "%prefix% <red>Purchase failed because the data could not be saved.</red> <gray>No item was delivered and your balance was not changed.</gray>"

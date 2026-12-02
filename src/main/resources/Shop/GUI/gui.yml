@@ -1,0 +1,47 @@
+title: "<#55C8FF><bold>Diamond Shop</bold></#55C8FF>"
+size: 27
+
+filler:
+  enabled: true
+  material: BLACK_STAINED_GLASS_PANE
+  name: " "
+
+product-slots:
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  - 25
+
+navigation:
+  next:
+    enabled: true
+    slot: 26
+    material: GREEN_STAINED_GLASS_PANE
+    name: "<green><bold>Next Page</bold></green>"
+    lore:
+      - "<gray>Click to view the next page.</gray>"
+
+  back:
+    enabled: true
+    slot: 18
+    material: RED_STAINED_GLASS_PANE
+    name: "<red><bold>Previous Page</bold></red>"
+    lore:
+      - "<gray>Click to return to the previous page.</gray>"
+
+item-display:
+  lore:
+    - ""
+    - "<gray>Price: <#55C8FF>%price% Diamonds</#55C8FF>"
+    - ""
+    - "<yellow>Click to purchase</yellow>"
